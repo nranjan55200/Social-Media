@@ -1,0 +1,42 @@
+.app-container {
+    display: flex;
+}
+
+.content{
+    width: 100%;
+}
+
+.sidebar{
+    min-height: 740px;
+}
+
+.Form{
+    width: 50%;
+    margin: 50px;
+}
+
+.post-card{
+    margin: 20px 50px;
+}
+
+.hastags{
+    margin: 0px 3px;
+}
+
+.reactions{
+    margin: 15px 0 0 0;
+}
+
+.create_post{
+    width: 80%;
+    margin-top: 50px;
+    margin-left: 10%;
+}
+
+.Welcome_msg {
+    margin: 100px 0px;
+}
+
+.spinner{
+    margin: 10% 0;
+}
